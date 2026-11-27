@@ -1,0 +1,3 @@
+[submodule "offline-contest-templates/cp-algorithms"]
+	path = offline-contest-templates/cp-algorithms
+	url = https://github.com/cp-algorithms/cp-algorithms
